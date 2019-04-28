@@ -1,2 +1,3 @@
-Description of the purpose of the project:
-The goal is to design a system for automating work within a gym. The system allows the participant to choose the games that he wishes to exercise as well as to determine the duration of the subscription and determine the cost based on the game and time of subscription.
+Training project for the course: "Designing software architectures"
+
+Mazen Omran 13541/2
